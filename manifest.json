@@ -1,0 +1,9 @@
+{
+    "id": "windows-paths",
+    "name": "Windows Paths",
+    "version": "0.1.0",
+    "minAppVersion": "1.4.0",
+    "description": "Styles Windows and UNC paths written as inline code, and reveals them in Explorer on Ctrl+click.",
+    "author": "Bastian Bechtold",
+    "isDesktopOnly": true
+}
