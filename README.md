@@ -15,6 +15,13 @@ Backticks keep the backslashes intact (plain Markdown turns `\\` into `\`). The 
 - wraps long paths at any character instead of at word boundaries,
 - reveals the file or folder in Explorer on **Ctrl+click**, in Reading view, Live Preview and source mode.
 
+| Icon | Kind | Example |
+|:----:|------|---------|
+| <img src="images/folder.svg" width="20"> | Local folder | `C:\Windows\System32` |
+| <img src="images/file.svg" width="20"> | Local file | `C:\Templates\report.docx` |
+| <img src="images/network-folder.svg" width="20"> | Network folder | `\\fileserver\team\reports` |
+| <img src="images/network-file.svg" width="20"> | Network file | `\\fileserver\team\reports\q3.xlsx` |
+
 The plugin recognizes drive paths (`C:\...`) and UNC paths with at least a server and a share (`\\server\share...`). It also accepts paths in double quotes, as produced by Explorer's "Copy as path". Other inline code is left alone.
 
 ## Customizing
