@@ -6,7 +6,8 @@
     "private": true,
     "scripts": {
         "dev": "node esbuild.config.mjs",
-        "build": "tsc --noEmit && node esbuild.config.mjs production"
+        "build": "tsc --noEmit && node esbuild.config.mjs production",
+        "icons": "node scripts/icons.mjs"
     },
     "keywords": [],
     "author": "Bastian Bechtold",

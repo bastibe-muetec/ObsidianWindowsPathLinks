@@ -50,6 +50,7 @@ Each path also gets one of the classes `winpath-folder`, `winpath-file`, `winpat
 npm install
 npm run dev     # watch mode, copies the build into test-vault/
 npm run build   # production build
+npm run icons   # regenerate the icons in styles.css and images/ from scripts/icons.mjs
 ```
 
 Open `test-vault/` in Obsidian and enable the plugin to try it.
